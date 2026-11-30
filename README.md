@@ -20,6 +20,7 @@ If you find this repo useful,Please consider giving it a star⭐!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1386-cinema-seat-allocation) |
 | [1563-stone-game-v](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1563-stone-game-v) |
@@ -165,6 +166,7 @@ If you find this repo useful,Please consider giving it a star⭐!
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1386-cinema-seat-allocation) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/2747-count-zero-request-servers) |
@@ -386,4 +388,8 @@ If you find this repo useful,Please consider giving it a star⭐!
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Adarshsharma10/LEETCODE_Problems/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
